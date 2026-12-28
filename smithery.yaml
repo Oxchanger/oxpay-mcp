@@ -1,0 +1,21 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      oxpayApiKey:
+        type: string
+        description: Optional merchant API key (oxp_live_... or oxp_test_...). Leave empty for advisor, catalog, webhook verifier, snippet generator & sandbox demo.
+      oxpayBaseUrl:
+        type: string
+        default: https://oxwallet.app
+        description: Optional base URL override.
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/oxpay-mcp.mjs'],
+      env: {
+        ...(config.oxpayApiKey ? { OXPAY_API_KEY: config.oxpayApiKey } : {}),
+        ...(config.oxpayBaseUrl ? { OXPAY_BASE_URL: config.oxpayBaseUrl } : {}),
+      },
+    })

@@ -1,0 +1,6 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/server.json",
+  "maintainers": ["Oxchanger"],
+  "name": "oxpay-mcp",
+  "description": "Official MCP server for OxPay by OxWallet (zero-KYC crypto payment gateway, 0% Direct / 0.5% Vault, 25 assets, 25 MIT plugins, sandbox demo, HMAC-SHA256 verifier)."
+}

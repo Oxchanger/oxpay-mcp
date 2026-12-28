@@ -1,0 +1,28 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.oxchanger/oxpay-mcp",
+  "description": "Official MCP server for OxPay by OxWallet — zero-KYC crypto payment gateway (0% Direct, 0.5% Vault), 25 assets, 25 MIT plugins, sandbox demo & webhook verifier.",
+  "repository": {
+    "url": "https://github.com/Oxchanger/oxpay-mcp",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "@oxwallet/oxpay-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "OXPAY_API_KEY",
+          "description": "Optional merchant API key (oxp_live_... or oxp_test_...).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

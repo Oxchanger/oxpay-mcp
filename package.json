@@ -1,0 +1,48 @@
+{
+  "name": "@oxwallet/oxpay-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for OxPay by OxWallet — zero-KYC crypto payment gateway (0% Direct Non-Custodial, 0.5% Custodial Vault, 6% Card/Apple Pay router), 25 assets, 25 MIT plugins, HMAC-SHA256 webhook verifier, and zero-auth sandbox demo.",
+  "type": "module",
+  "license": "MIT",
+  "author": "OxWallet / OxPay <oxchangerco@gmail.com>",
+  "homepage": "https://oxwallet.app/docs",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Oxchanger/oxpay-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Oxchanger/oxpay-mcp/issues"
+  },
+  "bin": {
+    "oxpay-mcp": "./bin/oxpay-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/oxpay-mcp.mjs",
+    "test": "node ./test/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "oxpay",
+    "oxwallet",
+    "crypto-payments",
+    "usdt",
+    "ton",
+    "bitcoin",
+    "no-kyc",
+    "non-custodial",
+    "payment-gateway",
+    "woocommerce",
+    "whmcs",
+    "telegram-bot"
+  ]
+}
